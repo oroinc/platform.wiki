@@ -1,1 +1,1 @@
-Welcome to the platform wiki!
+Welcome to the OroPlatform wiki!
